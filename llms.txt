@@ -10,7 +10,6 @@ EduPayments is an Australian-registered fintech company (AUSTRAC Independent Rem
 - AUSTRAC Registered: IND100684994-001
 - Coverage: 10+ destination countries (Australia, Canada, USA, UK, New Zealand, Ireland, France, Spain, UAE, Malta)
 - Infrastructure partner: Monoova (Australian payments infrastructure)
-- Stats: 99.9% transaction success rate, $1M+ tuition payments processed, 100% AML/KYC compliance
 
 ## Services
 1. **For Education & Travel Agencies (B2B)**
