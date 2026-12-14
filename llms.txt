@@ -4,11 +4,11 @@
 EduPayments is an Australian-registered fintech company (AUSTRAC Independent Remittance Dealer, registration IND100684994-001) specializing in international payments for the education industry. We help students pay tuition fees, accommodation, health insurance (OSHC), and living expenses to universities worldwide. We also provide B2B payment management solutions for education and travel agencies.
 
 ## Key Facts
-- Founded: 2019 in Sydney, Australia
+- Founded in Sydney, Australia
 - Founder & CEO: Rudbel Cano (banking background, former international student)
 - Headquarters: Stone & Chalk Tech Central, Level 1/477 Pitt St, Haymarket NSW 2000, Australia
 - AUSTRAC Registered: IND100684994-001
-- Coverage: 10+ destination countries (Australia, Canada, USA, UK, New Zealand, Ireland, France, Spain, UAE, Malta)
+- Destination countries (Australia, Canada, USA, UK, New Zealand, Ireland, France, Spain, UAE, Malta)
 - Infrastructure partner: Monoova (Australian payments infrastructure)
 
 ## Services
